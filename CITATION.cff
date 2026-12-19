@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 title: >-
-  Financial-NRF: A Numerical Reliability Framework for
-  Retrieval-Augmented AI Systems
+  Financial-NRF: code, per-response outputs and demo for
+  "Reference-Free Reliability Scores Cannot See Corrupted Evidence"
 message: >-
   If you use this software or refer to its findings, please
-  cite it using the metadata below.
+  cite the preprint listed under preferred-citation.
 type: software
 authors:
   - given-names: Aaron Prakash
@@ -12,22 +12,34 @@ authors:
     affiliation: Ulster University
 repository-code: 'https://github.com/aaronsunny007/Financial-NRF'
 abstract: >-
-  A measurement framework for retrieval-augmented question
-  answering over financial documents. Four independent
-  checks - execution accuracy, numerical evidence support,
-  gold-free post-hoc arithmetic verification, and confidence
-  calibration - are applied to generated answers and
-  combined into a composite reliability score. Two
-  falsification experiments show that the composite fails to
-  track reliability under graded evidence degradation
-  (r = -0.10) and inverts the ranking of two systems whose
-  true ordering is known, while the individual diagnostic
-  components remain informative.
+  Code, prompts, per-response outputs and a pipeline that
+  reproduces every result on free CPU runners, behind a
+  controlled test of whether reference-free reliability
+  scores for retrieval-augmented generation notice corrupted
+  evidence in numerical financial question answering (FinQA
+  and TAT-QA; Qwen2.5 3B, 7B and 14B and Llama-3.1 8B).
+  Response-side scores stay close to chance at telling
+  corrupted from clean evidence, while a cell-level check
+  against a trusted structured copy detects realistic
+  swapped-period and swapped-row errors (AUROC 0.87 to
+  0.99). A results-explorer demo is in deploy/.
 keywords:
   - retrieval-augmented generation
   - financial question answering
-  - reliability metrics
-  - hallucination detection
-  - confidence calibration
+  - reliability scores
+  - evidence corruption
   - FinQA
+  - TAT-QA
 license: MIT
+preferred-citation:
+  type: unpublished
+  title: >-
+    Reference-Free Reliability Scores Cannot See Corrupted
+    Evidence: A Controlled Test for Numerical
+    Retrieval-Augmented QA in Finance
+  authors:
+    - given-names: Aaron Prakash
+      family-names: Gandi
+      affiliation: Ulster University
+  status: preprint
+  year: 2026
